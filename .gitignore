@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+
+# Docker
+postgres-data/
+docker-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

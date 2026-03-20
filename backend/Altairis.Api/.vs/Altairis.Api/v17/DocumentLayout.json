@@ -1,0 +1,787 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\createreservationusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\createreservationusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E574EC0-B94A-452B-BA71-C7D23EF8FA10}|TestProject\\Altairis.TestProject.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\testproject\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E574EC0-B94A-452B-BA71-C7D23EF8FA10}|TestProject\\Altairis.TestProject.csproj|solutionrelative:testproject\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.infrastructure\\repositories\\roomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|solutionrelative:altairis.infrastructure\\repositories\\roomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\iroomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\iroomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\controllers\\roomtypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\controllers\\roomtypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFD0DCB2-76B0-4234-8C6E-C08B09A7E593}|Altairis.Domain\\Altairis.Domain.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFD0DCB2-76B0-4234-8C6E-C08B09A7E593}|Altairis.Domain\\Altairis.Domain.csproj|solutionrelative:altairis.domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\dtos\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\dtos\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E574EC0-B94A-452B-BA71-C7D23EF8FA10}|TestProject\\Altairis.TestProject.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\testproject\\altairiscontextinmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E574EC0-B94A-452B-BA71-C7D23EF8FA10}|TestProject\\Altairis.TestProject.csproj|solutionrelative:testproject\\altairiscontextinmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.infrastructure\\repositories\\availabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|solutionrelative:altairis.infrastructure\\repositories\\availabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\altairis.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\altairis.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.infrastructure\\repositories\\hotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|solutionrelative:altairis.infrastructure\\repositories\\hotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFD0DCB2-76B0-4234-8C6E-C08B09A7E593}|Altairis.Domain\\Altairis.Domain.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.domain\\entities\\availability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFD0DCB2-76B0-4234-8C6E-C08B09A7E593}|Altairis.Domain\\Altairis.Domain.csproj|solutionrelative:altairis.domain\\entities\\availability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\getroomtypesbyhotelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\getroomtypesbyhotelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\createroomtypeusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\createroomtypeusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\services\\roomtypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\services\\roomtypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\iroomtypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\iroomtypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\ihotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\ihotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\dtos\\createroomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\dtos\\createroomtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.infrastructure\\data\\altairiscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|solutionrelative:altairis.infrastructure\\data\\altairiscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\createhotelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\createhotelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\gethotelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\gethotelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\services\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\services\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\ihotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\ihotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\dtos\\createhoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\dtos\\createhoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFD0DCB2-76B0-4234-8C6E-C08B09A7E593}|Altairis.Domain\\Altairis.Domain.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.domain\\entities\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFD0DCB2-76B0-4234-8C6E-C08B09A7E593}|Altairis.Domain\\Altairis.Domain.csproj|solutionrelative:altairis.domain\\entities\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\services\\availabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\services\\availabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.api\\controllers\\availabilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FCB67E-BB32-44CE-9F10-20A3AB331D8D}|Altairis.Api\\Altairis.Api.csproj|solutionrelative:altairis.api\\controllers\\availabilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E574EC0-B94A-452B-BA71-C7D23EF8FA10}|TestProject\\Altairis.TestProject.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\testproject\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E574EC0-B94A-452B-BA71-C7D23EF8FA10}|TestProject\\Altairis.TestProject.csproj|solutionrelative:testproject\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\iavailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\iavailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\getavailabilityusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\getavailabilityusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\createavailabilityusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\createavailabilityusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\iavailabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\iavailabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\dtos\\createavailabilitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\dtos\\createavailabilitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.infrastructure\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CA72E0-7317-4458-ABF8-13D215928F32}|Altairis.Infrastructure\\Altairis.Infrastructure.csproj|solutionrelative:altairis.infrastructure\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\usecases\\getreservationusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\usecases\\getreservationusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|e:\\proyectos\\altairis-backoffice\\backend\\altairis.api\\altairis.application\\interface\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4006753C-FF7A-4562-977B-34F723CF7361}|Altairis.Application\\Altairis.Application.csproj|solutionrelative:altairis.application\\interface\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 429,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\TestProject\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestProject\\UnitTest1.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\TestProject\\UnitTest1.cs",
+              "RelativeToolTip": "TestProject\\UnitTest1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T20:19:28.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Services\\ReservationService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\ReservationService.cs",
+              "RelativeToolTip": "Altairis.Application\\Services\\ReservationService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwEwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:35:51.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "Altairis.Api\\Controllers\\ReservationsController.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "Altairis.Api\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:37:33.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateReservationUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateReservationUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\CreateReservationUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateReservationUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\CreateReservationUseCase.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwB0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:53:54.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoomTypeRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\RoomTypeRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Infrastructure\\Repositories\\RoomTypeRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\RoomTypeRepository.cs",
+              "RelativeToolTip": "Altairis.Infrastructure\\Repositories\\RoomTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:59:44.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRoomTypeRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IRoomTypeRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IRoomTypeRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IRoomTypeRepository.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IRoomTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:58:39.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomTypesController.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\RoomTypesController.cs",
+              "RelativeDocumentMoniker": "Altairis.Api\\Controllers\\RoomTypesController.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\RoomTypesController.cs",
+              "RelativeToolTip": "Altairis.Api\\Controllers\\RoomTypesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:41:41.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Domain\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "Altairis.Domain\\Entities\\Reservation.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Domain\\Entities\\Reservation.cs",
+              "RelativeToolTip": "Altairis.Domain\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:39:19.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateReservationDto.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateReservationDto.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Dtos\\CreateReservationDto.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateReservationDto.cs",
+              "RelativeToolTip": "Altairis.Application\\Dtos\\CreateReservationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:49:00.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Altairis.Api\\Program.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Program.cs",
+              "RelativeToolTip": "Altairis.Api\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAawCgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:25:20.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AvailabilityController.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\AvailabilityController.cs",
+              "RelativeDocumentMoniker": "Altairis.Api\\Controllers\\AvailabilityController.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\AvailabilityController.cs",
+              "RelativeToolTip": "Altairis.Api\\Controllers\\AvailabilityController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:29:29.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AvailabilityRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\AvailabilityRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Infrastructure\\Repositories\\AvailabilityRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\AvailabilityRepository.cs",
+              "RelativeToolTip": "Altairis.Infrastructure\\Repositories\\AvailabilityRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA/wCgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:12:53.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AvailabilityService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\AvailabilityService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Services\\AvailabilityService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\AvailabilityService.cs",
+              "RelativeToolTip": "Altairis.Application\\Services\\AvailabilityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:21:25.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Altairis.Api\\appsettings.Development.json",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\appsettings.Development.json",
+              "RelativeToolTip": "Altairis.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T18:33:36.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AltairisContextInMemory.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\TestProject\\AltairisContextInMemory.cs",
+              "RelativeDocumentMoniker": "TestProject\\AltairisContextInMemory.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\TestProject\\AltairisContextInMemory.cs",
+              "RelativeToolTip": "TestProject\\AltairisContextInMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T19:18:23.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\TestProject\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "TestProject\\GlobalUsings.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\TestProject\\GlobalUsings.cs",
+              "RelativeToolTip": "TestProject\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T18:27:39.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Altairis.Api\\appsettings.json",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\appsettings.json",
+              "RelativeToolTip": "Altairis.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T18:33:30.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAvailabilityRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IAvailabilityRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IAvailabilityRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IAvailabilityRepository.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IAvailabilityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:50:54.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetAvailabilityUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetAvailabilityUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\GetAvailabilityUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetAvailabilityUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\GetAvailabilityUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:22:32.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateAvailabilityUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateAvailabilityUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\CreateAvailabilityUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateAvailabilityUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\CreateAvailabilityUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:21:56.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAvailabilityService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IAvailabilityService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IAvailabilityService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IAvailabilityService.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IAvailabilityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:15:11.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateAvailabilityDto.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateAvailabilityDto.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Dtos\\CreateAvailabilityDto.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateAvailabilityDto.cs",
+              "RelativeToolTip": "Altairis.Application\\Dtos\\CreateAvailabilityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:19:13.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Altairis.Api.csproj",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Altairis.Api.csproj",
+              "RelativeDocumentMoniker": "Altairis.Api\\Altairis.Api.csproj",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Altairis.Api.csproj",
+              "RelativeToolTip": "Altairis.Api\\Altairis.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T19:32:35.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "RelativeToolTip": "Altairis.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T20:07:48.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HotelRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\HotelRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Infrastructure\\Repositories\\HotelRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Repositories\\HotelRepository.cs",
+              "RelativeToolTip": "Altairis.Infrastructure\\Repositories\\HotelRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:17:39.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "GetReservationUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetReservationUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\GetReservationUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetReservationUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\GetReservationUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T20:15:03.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IReservationRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IReservationRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IReservationRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IReservationRepository.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:49:33.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RoomTypeService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\RoomTypeService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Services\\RoomTypeService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\RoomTypeService.cs",
+              "RelativeToolTip": "Altairis.Application\\Services\\RoomTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T17:19:52.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetRoomTypesByHotelUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetRoomTypesByHotelUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\GetRoomTypesByHotelUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetRoomTypesByHotelUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\GetRoomTypesByHotelUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T17:21:49.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Availability.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Domain\\Entities\\Availability.cs",
+              "RelativeDocumentMoniker": "Altairis.Domain\\Entities\\Availability.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Domain\\Entities\\Availability.cs",
+              "RelativeToolTip": "Altairis.Domain\\Entities\\Availability.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:33:33.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IRoomTypeService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IRoomTypeService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IRoomTypeService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IRoomTypeService.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IRoomTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T17:19:00.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AltairisContext.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Data\\AltairisContext.cs",
+              "RelativeDocumentMoniker": "Altairis.Infrastructure\\Data\\AltairisContext.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Infrastructure\\Data\\AltairisContext.cs",
+              "RelativeToolTip": "Altairis.Infrastructure\\Data\\AltairisContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:36:43.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateRoomTypeDto.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateRoomTypeDto.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Dtos\\CreateRoomTypeDto.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateRoomTypeDto.cs",
+              "RelativeToolTip": "Altairis.Application\\Dtos\\CreateRoomTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:57:51.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateRoomTypeUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateRoomTypeUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\CreateRoomTypeUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateRoomTypeUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\CreateRoomTypeUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:59:11.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HotelsController.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\HotelsController.cs",
+              "RelativeDocumentMoniker": "Altairis.Api\\Controllers\\HotelsController.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Api\\Controllers\\HotelsController.cs",
+              "RelativeToolTip": "Altairis.Api\\Controllers\\HotelsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:37:20.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IHotelRepository.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IHotelRepository.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IHotelRepository.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IHotelRepository.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IHotelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:15:45.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateHotelUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateHotelUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\CreateHotelUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\CreateHotelUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\CreateHotelUseCase.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:19:53.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetHotelUseCase.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetHotelUseCase.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\UseCases\\GetHotelUseCase.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\UseCases\\GetHotelUseCase.cs",
+              "RelativeToolTip": "Altairis.Application\\UseCases\\GetHotelUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:33:16.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IHotelService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IHotelService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Interface\\IHotelService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Interface\\IHotelService.cs",
+              "RelativeToolTip": "Altairis.Application\\Interface\\IHotelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:29:51.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateHotelDto.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateHotelDto.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Dtos\\CreateHotelDto.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Dtos\\CreateHotelDto.cs",
+              "RelativeToolTip": "Altairis.Application\\Dtos\\CreateHotelDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:13:26.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HotelService.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\HotelService.cs",
+              "RelativeDocumentMoniker": "Altairis.Application\\Services\\HotelService.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Application\\Services\\HotelService.cs",
+              "RelativeToolTip": "Altairis.Application\\Services\\HotelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:35:43.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Domain\\Entities\\Hotel.cs",
+              "RelativeDocumentMoniker": "Altairis.Domain\\Entities\\Hotel.cs",
+              "ToolTip": "E:\\Proyectos\\altairis-backoffice\\backend\\Altairis.Api\\Altairis.Domain\\Entities\\Hotel.cs",
+              "RelativeToolTip": "Altairis.Domain\\Entities\\Hotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:33:12.082Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 55,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
